@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Área de estudos da plataforma METORA.">
+    <title>Área de Estudos | METORA</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #101827;
+        }
+
+        header {
+            background: #101827;
+            color: white;
+            padding: 22px 8%;
+        }
+
+        header a {
+            color: #60a5fa;
+            text-decoration: none;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .apresentacao {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .apresentacao h1 {
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+
+        .apresentacao p {
+            color: #64748b;
+        }
+
+        .materias {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .materia {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .materia h2 {
+            color: #2563eb;
+            margin-bottom: 12px;
+        }
+
+        .materia p {
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+
+        .materia a {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 7px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html">METORA</a>
+    </header>
+
+    <main>
+        <section class="apresentacao">
+            <h1>Área de estudos</h1>
+            <p>Escolha uma matéria e comece sua preparação.</p>
+        </section>
+
+        <section class="materias">
+
+            <article class="materia">
+                <h2>Matemática</h2>
+                <p>Aprenda conceitos, resolva questões e pratique.</p>
+                <a href="#">Acessar matéria</a>
+            </article>
+
+            <article class="materia">
+                <h2>Português</h2>
+                <p>Estude gramática, interpretação e compreensão textual.</p>
+                <a href="#">Acessar matéria</a>
+            </article>
+
+            <article class="materia">
+                <h2>Redação</h2>
+                <p>Aprenda a estruturar textos e desenvolver argumentos.</p>
+                <a href="#">Acessar matéria</a>
+            </article>
+
+            <article class="materia">
+                <h2>Ciências</h2>
+                <p>Revise conteúdos importantes e pratique exercícios.</p>
+                <a href="#">Acessar matéria</a>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 METORA. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
